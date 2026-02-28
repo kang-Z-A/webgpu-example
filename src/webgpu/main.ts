@@ -178,7 +178,7 @@ let composerApi: ReturnType<typeof useComposerHook> | null = null
 async function initEnvMap2() {
     const loader = new THREE.CubeTextureLoader();
     loader.setPath('hdr/cubeTexture/rostock_laage_airport_2k_blurred_cold/');
-    
+
     const textureCube2 = loader.load(['px.png', 'nx.png', 'py.png', 'ny.png', 'pz.png', 'nz.png']);
     // scene.background = textureCube2;
     scene.environment = textureCube2;
@@ -298,7 +298,7 @@ async function initThreeScene(urls: string[]) {
     const containerWidth = viewerContainer.clientWidth
     const containerHeight = viewerContainer.clientHeight
 
-    renderer.localClippingEnabled = true
+    // renderer.localClippingEnabled = true
     if (loadingTextEl) loadingTextEl.textContent = '正在初始化渲染器...'
     renderer.setPixelRatio(window.devicePixelRatio);
     renderer.setSize(containerWidth, containerHeight)

@@ -357,14 +357,14 @@ async function initThreeScene(urls: string[]) {
     mapControls.enableDamping = false
     mapControls.screenSpacePanning = false
 
-    // composerApi = useComposerHook({
-    //     renderer,
-    //     scene,
-    //     camera,
-    //     containerWidth,
-    //     containerHeight,
-    //     highlightColor: '#0f0',
-    // })
+    composerApi = useComposerHook({
+        renderer,
+        scene,
+        camera,
+        containerWidth,
+        containerHeight,
+        highlightColor: '#0f0',
+    })
 
     const ambientLight = new THREE.AmbientLight(0xffffff, 0.35) // 环境光
     scene.add(ambientLight)
