@@ -435,7 +435,7 @@ function addRaycaster(event: MouseEvent) {
             z: pos.z,
             duration: 0.5,
             ease: 'power2.inOut'
-        })
+        }, "<") // "<" 表示与前一个动画同时开始，实现同步
         highlightObject(object)
         gsapTimeLine.play()
     }
