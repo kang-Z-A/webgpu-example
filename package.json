@@ -9,9 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@types/three": "^0.184.1",
+    "@types/three": "^0.185.0",
     "gsap": "^3.13.0",
-    "three": "^0.184.0"
+    "three": "^0.185.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.1",

@@ -5,6 +5,7 @@
     "target": "ES2022",
     "moduleResolution": "bundler",
     "strict": true,
+    "ignoreDeprecations": "6.0",
     "downlevelIteration": true,
     "skipLibCheck": true,
     "jsx": "preserve",
@@ -12,7 +13,6 @@
     "forceConsistentCasingInFileNames": true,
     "allowJs": true,
     "baseUrl": ".",
-    "outDir": "build",
     "paths": {
       "three/*":["./node_modules/@types/three/*"]
     }
