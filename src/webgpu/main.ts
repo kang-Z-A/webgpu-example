@@ -304,7 +304,7 @@ async function initThreeScene(urls: string[]) {
     renderer.setSize(containerWidth, containerHeight)
     renderer.shadowMap.enabled = true // 渲染器阴影渲染
     // renderer.shadowMap.type = THREE.PCFShadowMap;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap // 阴影类型
+    renderer.shadowMap.type = THREE.PCFShadowMap // 阴影类型
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping
     renderer.toneMappingExposure = 0.8
